@@ -1,5 +1,9 @@
 <img width="960" height="480" alt="cmd_QyADA3zQEw" src="https://github.com/user-attachments/assets/bae20767-3c18-4496-8f4e-a97477e37595" />
 
+<img width="1183" height="929" alt="Noesis_3bfOZUpKrN" src="https://github.com/user-attachments/assets/a2df6fc1-ecb3-4818-a971-a7d9e7ace09f" />
+<img width="1183" height="929" alt="Noesis_8imSPQyoDE" src="https://github.com/user-attachments/assets/87108062-5c2c-4971-b78e-df380e276a39" />
+<img width="1183" height="929" alt="Noesis_uAiNCx6hHH" src="https://github.com/user-attachments/assets/534e4a98-50c3-46e3-be91-db73b939d22e" />
+<img width="1183" height="929" alt="Noesis_6FFUVBUb2A" src="https://github.com/user-attachments/assets/d46462e1-5aa8-4e78-b82e-2b19eedcff4e" />
 
 # Appleseed EX (PS2) modding tool
 
